@@ -20,6 +20,7 @@ Ein modernes, vollflächig skalierendes Memory-Spiel mit 6 Themes, Multitouch-Zw
 | Theme | Emojis |
 |---|---|
 | 🌆 Neon | 🐶 🐱 🦁 🦊 🦄 🦋 🌸 🌙 |
+| 🎄 Weihnachten | 🎄 🎅 ⛄ 🎁 🔔 🍪 🦌 🕯️ |
 | 🚀 Weltraum | 🚀 🪐 🌕 ⭐ 👽 🛸 ☄️ 🌌 |
 | 🌊 Ozean | 🐙 🐠 🐬 🐳 🦈 🐚 🪸 🦀 |
 | 🌲 Wald | 🦉 🦌 🐿️ 🦔 🐻 🐺 🍄 🌲 |
